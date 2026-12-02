@@ -1,2 +1,3 @@
-# FluDetectManage
-This project gets its born with the team task in SoftwareProject course.Mainly used for helping manager see the detecting situation in his/her place.
+# FluDetectManagementSystem
+
+软件工程课设：疫情管理系统
